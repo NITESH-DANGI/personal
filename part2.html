@@ -1,0 +1,243 @@
+<body>
+<!-- ===== PASSWORD PAGE ===== -->
+<div id="password-page">
+<div class="petal" style="left:5%;width:12px;height:12px;animation-duration:7s;animation-delay:0s"></div>
+<div class="petal" style="left:10%;width:16px;height:16px;animation-duration:9s;animation-delay:1s"></div>
+<div class="petal" style="left:18%;width:10px;height:10px;animation-duration:6s;animation-delay:3s"></div>
+<div class="petal" style="left:25%;width:14px;height:14px;animation-duration:8s;animation-delay:0.5s"></div>
+<div class="petal" style="left:32%;width:18px;height:18px;animation-duration:10s;animation-delay:2s"></div>
+<div class="petal" style="left:40%;width:9px;height:9px;animation-duration:5.5s;animation-delay:4s"></div>
+<div class="petal" style="left:48%;width:15px;height:15px;animation-duration:7.5s;animation-delay:1.5s"></div>
+<div class="petal" style="left:55%;width:11px;height:11px;animation-duration:6.5s;animation-delay:5s"></div>
+<div class="petal" style="left:62%;width:20px;height:20px;animation-duration:11s;animation-delay:0.8s"></div>
+<div class="petal" style="left:68%;width:13px;height:13px;animation-duration:8.5s;animation-delay:3.5s"></div>
+<div class="petal" style="left:75%;width:8px;height:8px;animation-duration:5s;animation-delay:6s"></div>
+<div class="petal" style="left:82%;width:17px;height:17px;animation-duration:9.5s;animation-delay:2.5s"></div>
+<div class="petal" style="left:88%;width:10px;height:10px;animation-duration:6s;animation-delay:7s"></div>
+<div class="petal" style="left:93%;width:14px;height:14px;animation-duration:7.8s;animation-delay:1.2s"></div>
+<div class="petal" style="left:15%;width:19px;height:19px;animation-duration:10.5s;animation-delay:4.5s"></div>
+<div class="petal" style="left:35%;width:11px;height:11px;animation-duration:6.8s;animation-delay:6.5s"></div>
+<div class="petal" style="left:50%;width:15px;height:15px;animation-duration:8.2s;animation-delay:0.3s"></div>
+<div class="petal" style="left:65%;width:9px;height:9px;animation-duration:5.8s;animation-delay:7.5s"></div>
+<div class="petal" style="left:78%;width:16px;height:16px;animation-duration:9.2s;animation-delay:3.8s"></div>
+<div class="petal" style="left:42%;width:12px;height:12px;animation-duration:7.3s;animation-delay:5.5s"></div>
+<div class="petal" style="left:58%;width:18px;height:18px;animation-duration:10.8s;animation-delay:2.2s"></div>
+<div class="petal" style="left:85%;width:10px;height:10px;animation-duration:6.2s;animation-delay:8s"></div>
+
+<div class="float-heart" style="left:8%;animation-duration:8s;animation-delay:0s">💕</div>
+<div class="float-heart" style="left:16%;animation-duration:10s;animation-delay:2s">💗</div>
+<div class="float-heart" style="left:24%;animation-duration:7s;animation-delay:4s">💖</div>
+<div class="float-heart" style="left:33%;animation-duration:9s;animation-delay:1s">💕</div>
+<div class="float-heart" style="left:42%;animation-duration:11s;animation-delay:3s">💗</div>
+<div class="float-heart" style="left:51%;animation-duration:6.5s;animation-delay:5s">💖</div>
+<div class="float-heart" style="left:60%;animation-duration:8.5s;animation-delay:0.5s">💕</div>
+<div class="float-heart" style="left:68%;animation-duration:10.5s;animation-delay:6s">💗</div>
+<div class="float-heart" style="left:76%;animation-duration:7.5s;animation-delay:2.5s">💖</div>
+<div class="float-heart" style="left:84%;animation-duration:9.5s;animation-delay:7s">💕</div>
+<div class="float-heart" style="left:90%;animation-duration:12s;animation-delay:1.5s">💗</div>
+<div class="float-heart" style="left:20%;animation-duration:8.8s;animation-delay:4.5s">💖</div>
+<div class="float-heart" style="left:55%;animation-duration:7.2s;animation-delay:6.5s">💕</div>
+<div class="float-heart" style="left:72%;animation-duration:9.8s;animation-delay:3.5s">💗</div>
+
+<div class="pwd-card">
+<div class="pwd-heart">💖</div>
+<h1 class="pwd-title">A Secret Awaits...</h1>
+<input type="password" id="pwd-input" class="pwd-input" placeholder="Enter the password..." autocomplete="off">
+<button class="pwd-btn" onclick="unlock()">Unlock My Heart 💕</button>
+<p class="pwd-hint">It's something only you would know 💕</p>
+<p class="pwd-error" id="pwd-error"></p>
+</div>
+</div>
+
+<!-- ===== LOVE PAGE ===== -->
+<div id="love-page" class="hidden">
+<!-- Hero -->
+<section class="love-hero">
+<span class="for-you-badge">✨ For You ✨</span>
+<h1>Meri Jaan</h1>
+<p class="love-tagline">Tere bina ye dil kuch adhura sa hai... har lamha tujhse shuru hota hai aur tujhpe khatam.</p>
+<div class="scroll-hint">▼</div>
+</section>
+
+<!-- Quote Strip -->
+<section class="quote-strip">
+<p>"In all the world, there is no heart for me like yours. In all the world, there is no love for you like mine."</p>
+</section>
+
+<!-- Shayari Section -->
+<section class="shayari-section">
+<p class="section-label">♥ From My Heart</p>
+<h2 class="section-title">Shayaris For You</h2>
+<div class="shayari-grid">
+<div class="shayari-card"><p class="shayari-text">Teri aankhon mein wo khwab hai,<br>jo mujhe neend mein bhi nahi milta,<br>tera chehra jab saamne aata hai,<br>toh duniya ka koi gham nahi milta.</p></div>
+<div class="shayari-card"><p class="shayari-text">Tere bina zindagi mein kuch adhura sa tha,<br>jaise chaand bina raat ka andhera sa tha,<br>phir tu aayi meri duniya mein,<br>aur sab kuch roshan ho gaya mera sa tha.</p></div>
+<div class="shayari-card"><p class="shayari-text">Jo tujhse milne ki chahat hai,<br>wo kisi aur se nahi hoti,<br>teri ek muskurahat ki khatir,<br>ye duniya bhi kam padh jaati hai.</p></div>
+<div class="shayari-card"><p class="shayari-text">Kuch rishte alfazon se nahi hote,<br>kuch ehsaas bayaan se nahi hote,<br>jo dil se dil ka rishta hai humara,<br>wo duniya ke kisi usool se nahi hota.</p></div>
+</div>
+</section>
+
+<!-- Pickup Lines -->
+<section class="pickup-section">
+<p class="section-label">💌 Just For You</p>
+<h2 class="section-title">Lines That Remind Me of You</h2>
+<div class="pickup-container">
+<div class="pickup-card active"><p class="pickup-text">Agar duniya ke sabse khoobsurat cheez ki list banaaun, toh tera naam sabse pehle aayega... aur sabse baad mein bhi. 💕</p></div>
+<div class="pickup-card"><p class="pickup-text">Are you a magician? Because every time I look at you, everyone else disappears. ✨</p></div>
+<div class="pickup-card"><p class="pickup-text">Main chaand ko dekhta hoon toh tujhe yaad karta hoon... kyunki tum dono mein ek baat common hai — dono meri raaton ko roshan karte ho. 🌙</p></div>
+<div class="pickup-card"><p class="pickup-text">If I had a flower for every time you made me smile, I'd have an endless garden. 🌸</p></div>
+<div class="pickup-card"><p class="pickup-text">Teri ek muskaan meri poori mehnat ka badla hai... tujhe dekh ke lagta hai sab kuch worth it hai. 😊</p></div>
+<div class="pickup-card"><p class="pickup-text">Do you have a map? I keep getting lost in your eyes. 💫</p></div>
+<div class="pickup-nav">
+<button class="pickup-btn" onclick="prevLine()">‹</button>
+<span class="pickup-counter" id="pickup-counter">1 / 6</span>
+<button class="pickup-btn" onclick="nextLine()">›</button>
+</div>
+</div>
+</section>
+
+<!-- Importance Cards -->
+<section class="importance-section">
+<p class="section-label">💎 Why You Matter</p>
+<h2 class="section-title">You Are Everything</h2>
+<div class="imp-grid">
+<div class="imp-card"><div class="imp-icon">🌅</div><h3 class="imp-title">Meri Subah</h3><p class="imp-body">Tera good morning message meri poori subah bana deta hai. Tu nahi hoti toh din shuru hi nahi hota.</p></div>
+<div class="imp-card"><div class="imp-icon">🧩</div><h3 class="imp-title">Mera Missing Piece</h3><p class="imp-body">Zindagi mein sab kuch tha, par kuch adhura tha. Phir tu aayi — aur wo khaalipan bhar gaya.</p></div>
+<div class="imp-card"><div class="imp-icon">💪</div><h3 class="imp-title">Meri Taqat</h3><p class="imp-body">Jab duniya mushkil lagti hai, teri ek yaad mujhe phir se khada kar deti hai. Tu meri taqat hai.</p></div>
+<div class="imp-card"><div class="imp-icon">🏠</div><h3 class="imp-title">Mera Ghar</h3><p class="imp-body">Ghar wo jagah nahi jahan deewarein hoti hain — ghar wo hai jahan tu hoti hai. Tu mera ghar hai.</p></div>
+<div class="imp-card"><div class="imp-icon">📖</div><h3 class="imp-title">Meri Kahani</h3><p class="imp-body">Meri zindagi ki kitaab mein tera chapter sabse khoobsurat hai — aur ye abhi khatam nahi hua.</p></div>
+<div class="imp-card"><div class="imp-icon">🎯</div><h3 class="imp-title">Mera Irada</h3><p class="imp-body">Tere liye behtar banna chahta hoon — har roz, har pal. Tu meri wajah hai aur mera irada bhi.</p></div>
+</div>
+</section>
+
+<!-- Moments -->
+<section class="moments-section">
+<p class="section-label">📸 Our Story</p>
+<h2 class="section-title">Moments With You</h2>
+<div class="moments-grid">
+<div class="moment-card"><!-- Replace div below with <img src="photo.jpg" class="moment-img" alt="Memory"> --><div class="moment-placeholder">📍<span>Add Photo</span></div><div class="moment-overlay"><span class="moment-title">Pehli Baar Saath</span><span class="moment-desc">Wo pehli mulaqaat... dil dhadka tha</span></div></div>
+<div class="moment-card"><div class="moment-placeholder">🚗<span>Add Photo</span></div><div class="moment-overlay"><span class="moment-title">Woh Road Trip</span><span class="moment-desc">Raaste lambe the, par saath mein sab kuch short tha</span></div></div>
+<div class="moment-card"><div class="moment-placeholder">🌅<span>Add Photo</span></div><div class="moment-overlay"><span class="moment-title">Woh Shaam</span><span class="moment-desc">Suraj dhal raha tha, par humara waqt tham gaya tha</span></div></div>
+<div class="moment-card"><div class="moment-placeholder">☕<span>Add Photo</span></div><div class="moment-overlay"><span class="moment-title">Woh Chai Wali Shaam</span><span class="moment-desc">Do cup chai, hazaar baatein, ek lamha jo ab tak yaad hai</span></div></div>
+<div class="moment-card"><div class="moment-placeholder">🎉<span>Add Photo</span></div><div class="moment-overlay"><span class="moment-title">Jashne Mohabbat</span><span class="moment-desc">Teri muskaan hi mera sabse bada jashn hai</span></div></div>
+<div class="moment-card"><div class="moment-placeholder">✨<span>Add Photo</span></div><div class="moment-overlay"><span class="moment-title">Woh Ek Lamha</span><span class="moment-desc">Kuch lamhe zindagi bhar ke liye kaafi hote hain</span></div></div>
+</div>
+</section>
+
+<!-- Final Message -->
+<section class="final-section">
+<h2 class="final-title">Always & Forever</h2>
+<p class="final-text">Tu meri duniya hai, mera asmaan hai,<br>tere bina sab kuch veeraan hai.<br>Bas itna jaanna chahti hoon tujhe —<br>mera har pal, har saans, sirf tera hai. 💕</p>
+<div class="final-heart">💖</div>
+</section>
+</div>
+
+<!-- ===== BOSS DECOY PAGE ===== -->
+<div id="boss-page" class="hidden">
+<nav class="boss-topbar">
+<div class="boss-logo"><div class="boss-logo-icon">N</div> NexaCorp Intranet</div>
+<div class="boss-right">
+<span class="boss-date" id="boss-date"></span>
+<div class="boss-avatar">EMP</div>
+</div>
+</nav>
+<div class="boss-tabs">
+<div class="boss-tab active">Dashboard</div>
+<div class="boss-tab">My Tasks</div>
+<div class="boss-tab">HR Portal</div>
+<div class="boss-tab">Resources</div>
+<div class="boss-tab">Reports</div>
+<div class="boss-tab">IT Support</div>
+</div>
+<div class="boss-content">
+<div class="boss-welcome">
+<h2>Good morning! 👋</h2>
+<p>You have <strong>3 pending tasks</strong> due this week. Don't forget the daily standup at 10:00 AM.</p>
+</div>
+<div class="boss-actions">
+<div class="boss-action"><span class="boss-action-icon">📋</span>My Tasks</div>
+<div class="boss-action"><span class="boss-action-icon">🏢</span>Book Meeting Room</div>
+<div class="boss-action"><span class="boss-action-icon">💰</span>Submit Expense</div>
+<div class="boss-action"><span class="boss-action-icon">⏱️</span>Log Hours</div>
+<div class="boss-action"><span class="boss-action-icon">📁</span>Shared Drive</div>
+</div>
+<div class="boss-stats">
+<div class="boss-stat"><div class="boss-stat-value">3</div><div class="boss-stat-label">Pending Tasks</div></div>
+<div class="boss-stat"><div class="boss-stat-value">28.5</div><div class="boss-stat-label">Hours This Week</div></div>
+<div class="boss-stat"><div class="boss-stat-value">4</div><div class="boss-stat-label">Team Projects</div></div>
+<div class="boss-stat"><div class="boss-stat-value">1</div><div class="boss-stat-label">Pending Approvals</div></div>
+</div>
+<div class="boss-panels">
+<div class="boss-panel">
+<div class="boss-panel-title">My Tasks <span style="font-size:.8rem;color:#94a3b8;font-weight:400">This Week</span></div>
+<div class="boss-task"><div class="boss-task-dot" style="background:#ef4444"></div><span class="boss-task-name">Finalize Q2 Revenue Report</span><span class="boss-task-due">Due Today</span></div>
+<div class="boss-task"><div class="boss-task-dot" style="background:#f59e0b"></div><span class="boss-task-name">Update JIRA Sprint Board</span><span class="boss-task-due">Due Tomorrow</span></div>
+<div class="boss-task"><div class="boss-task-dot" style="background:#f59e0b"></div><span class="boss-task-name">Sprint Retrospective Prep</span><span class="boss-task-due">Wed</span></div>
+<div class="boss-task"><div class="boss-task-dot" style="background:#22c55e"></div><span class="boss-task-name">Client Presentation Deck v2</span><span class="boss-task-due">Thu</span></div>
+<div class="boss-task"><div class="boss-task-dot" style="background:#22c55e"></div><span class="boss-task-name">1:1 Prep — Manager Sync</span><span class="boss-task-due">Fri</span></div>
+</div>
+<div class="boss-panel">
+<div class="boss-panel-title">Announcements 📢</div>
+<div class="boss-announcement"><div class="boss-announcement-title">Office Closure — May 26 (Memorial Day)</div><div class="boss-announcement-date">Posted May 15, 2026 · HR Team</div></div>
+<div class="boss-announcement"><div class="boss-announcement-title">Scheduled IT Maintenance — May 24, 11 PM–3 AM</div><div class="boss-announcement-date">Posted May 14, 2026 · IT Ops</div></div>
+<div class="boss-announcement"><div class="boss-announcement-title">Town Hall Meeting — May 22 at 3 PM</div><div class="boss-announcement-date">Posted May 12, 2026 · Leadership</div></div>
+<div class="boss-announcement"><div class="boss-announcement-title">Updated Benefits Portal — New dental plan options</div><div class="boss-announcement-date">Posted May 10, 2026 · HR Benefits</div></div>
+</div>
+</div>
+<div class="boss-activity">
+<div class="boss-panel-title">Recent Activity</div>
+<div class="boss-activity-item"><div class="boss-initials" style="background:#3b82f6">AK</div><span class="boss-activity-text">Amit K. updated Sprint Board</span><span class="boss-activity-time">2h ago</span></div>
+<div class="boss-activity-item"><div class="boss-initials" style="background:#8b5cf6">PS</div><span class="boss-activity-text">Priya S. shared Q2 Analytics Report</span><span class="boss-activity-time">4h ago</span></div>
+<div class="boss-activity-item"><div class="boss-initials" style="background:#ec4899">RG</div><span class="boss-activity-text">Rahul G. commented on Client Deck</span><span class="boss-activity-time">Yesterday</span></div>
+<div class="boss-activity-item"><div class="boss-initials" style="background:#14b8a6">NM</div><span class="boss-activity-text">Neha M. approved expense claim #4521</span><span class="boss-activity-time">Yesterday</span></div>
+</div>
+</div>
+<footer class="boss-footer">
+<a href="#">Privacy Policy</a> · <a href="#">Terms of Use</a> · <a href="#">IT Help Desk</a> · <a href="#">Feedback</a>
+<br><br>© 2026 NexaCorp Technologies Pvt. Ltd. All rights reserved.
+<br><span style="font-size:.75rem">Session expires in 28 minutes · Intranet v4.2.1</span>
+</footer>
+</div>
+
+<script>
+const CORRECT_PASSWORD = "teri_aankhein";
+
+function unlock() {
+  const pwd = document.getElementById('pwd-input').value.trim();
+  const err = document.getElementById('pwd-error');
+  if (!pwd) { err.textContent = 'Please enter the password'; return; }
+  err.textContent = '';
+  if (pwd === CORRECT_PASSWORD) {
+    document.getElementById('password-page').classList.add('hidden');
+    document.getElementById('love-page').classList.remove('hidden');
+  } else {
+    document.getElementById('password-page').classList.add('hidden');
+    document.getElementById('boss-page').classList.remove('hidden');
+  }
+  window.scrollTo(0, 0);
+}
+
+document.getElementById('pwd-input').addEventListener('keydown', function(e) {
+  if (e.key === 'Enter') unlock();
+});
+
+// Pickup carousel
+let currentLine = 0;
+const cards = document.querySelectorAll('.pickup-card');
+const totalLines = cards.length;
+function showLine(n) {
+  cards.forEach(c => c.classList.remove('active'));
+  cards[n].classList.add('active');
+  document.getElementById('pickup-counter').textContent = (n + 1) + ' / ' + totalLines;
+}
+function nextLine() { currentLine = (currentLine + 1) % totalLines; showLine(currentLine); }
+function prevLine() { currentLine = (currentLine - 1 + totalLines) % totalLines; showLine(currentLine); }
+setInterval(nextLine, 5000);
+
+// Boss page date
+const d = new Date();
+const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const el = document.getElementById('boss-date');
+if (el) el.textContent = months[d.getMonth()] + ' ' + d.getDate() + ', ' + d.getFullYear();
+</script>
+</body>
+</html>
